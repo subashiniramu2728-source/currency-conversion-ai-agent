@@ -1,0 +1,7 @@
+streamlit
+requests
+pandas
+langchain
+langchain-groq
+groq
+python-dotenv
